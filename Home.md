@@ -1,1 +1,5 @@
-Welcome to the ap-exam-wiki wiki!
+## コンピュータ科学基礎
+- 2進数
+- 集合と論理
+- プログラム理論
+- 確率や統計
